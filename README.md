@@ -7,7 +7,7 @@ Artefak Tugas Besar mata kuliah **Manajemen Teknologi dan Inovasi (S2)**, *Innov
 | NIM | Nama |
 | --- | --- |
 | 201012610011 | Muhammad Azmi Anfasa Rizqi |
-| 2010126 | Teguh Patriananda |
+| 201012610014 | Teguh Patriananda |
 | 201012520008 | Justin Fairman Tan |
 
 **Demo langsung:** https://justftan.github.io/Tubes-MTI-Kelompok1/
