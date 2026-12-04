@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Telkom AI Scenario Navigator</title>
-<meta name="description" content="Alat interaktif perencanaan skenario layanan AI industri Telkom menuju 2030 - Kelompok 1 MTI S2">
+<meta name="description" content="Interactive scenario-planning tool for Telkom Indonesia's industrial AI services toward 2030 - Group 1, MTI Master's course">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
@@ -53,7 +53,7 @@ h3{font-size:17px;margin:0 0 4px;font-weight:600}
 .q.nb{background:var(--red)}.q.ah{background:var(--blue)}.q.bs{background:#b47c00}.q.pd{background:var(--green)}
 .q.ah,.q.pd{text-align:left}.q.nb,.q.bs{text-align:right;align-items:flex-end}
 .mark{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#fff;border:6px solid #111418;box-shadow:0 0 0 3px #fff;transition:left .6s ease,top .6s ease;pointer-events:none}
-.mark::after{content:"Posisi kini";position:absolute;left:50%;top:30px;transform:translateX(-50%);background:#111418;color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.mark::after{content:"Current position";position:absolute;left:50%;top:30px;transform:translateX(-50%);background:#111418;color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;white-space:nowrap}
 .axisx{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-top:6px}
 .read{margin-top:12px;font-size:15px;padding:12px 14px;border-left:6px solid var(--ink);background:var(--panel)}
 .sp{border-top:1px solid var(--rule);padding:12px 0}
@@ -116,166 +116,166 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 <body>
 <header class="top">
  <div class="wrap topin">
-  <div class="brand">Scenario Navigator · Kelompok 1</div>
-  <nav class="metro" aria-label="Langkah metode">
-   <a class="st" href="#peta"><i></i>Pertanyaan</a>
-   <a class="st" href="#drivers"><i></i>Pemindaian</a>
-   <a class="st" href="#drivers"><i></i>Faktor</a>
-   <a class="st" href="#peta"><i></i>Sumbu</a>
-   <a class="st" href="#skenario"><i></i>Skenario</a>
-   <a class="st" href="#peta"><i></i>Sinyal</a>
-   <a class="st" href="#ketahanan"><i></i>Strategi</a>
+  <div class="brand">Scenario Navigator · Group 1</div>
+  <nav class="metro" aria-label="Method steps">
+   <a class="st" href="#map-section"><i></i>Question</a>
+   <a class="st" href="#drivers"><i></i>Scan</a>
+   <a class="st" href="#drivers"><i></i>Drivers</a>
+   <a class="st" href="#map-section"><i></i>Axes</a>
+   <a class="st" href="#scenarios"><i></i>Scenarios</a>
+   <a class="st" href="#map-section"><i></i>Signposts</a>
+   <a class="st" href="#strategies"><i></i>Strategy</a>
   </nav>
  </div>
 </header>
 
 <main>
-<section class="band" id="peta">
+<section class="band" id="map-section">
  <div class="wrap">
-  <h1>Bangun fondasi AI sekarang, bangun AI berdaulat secara bertahap</h1>
-  <p class="lead">Alat bantu perencanaan skenario untuk layanan AI industri PT Telkom Indonesia menuju 2030. Pertanyaan utamanya: <b>ke mana Telkom sebaiknya berinvestasi di layanan AI untuk industri agar tetap unggul sampai 2030?</b> Pilih kondisi setiap sinyal penanda di sebelah kanan. Peta skenario, bobot tiap skenario, dan nilai tiap strategi akan langsung berubah.</p>
+  <h1>Build the AI foundations now, build sovereign AI step by step</h1>
+  <p class="lead">A scenario-planning tool for PT Telkom Indonesia's AI services for industry, looking ahead to 2030. The key question: <b>where should Telkom invest in industrial AI services to stay ahead through 2030?</b> Set the status of each signpost on the right. The scenario map, the weight of each scenario and the score of each strategy update instantly.</p>
   <div class="figs">
-   <div class="fg"><b>12</b><span>faktor pendorong</span></div>
-   <div class="fg"><b id="kcount">5</b><span>faktor penentu (kritis)</span></div>
-   <div class="fg"><b>4</b><span>skenario 2030</span></div>
-   <div class="fg"><b>8</b><span>sinyal penanda</span></div>
-   <div class="fg"><b id="nrcount">3</b><span>langkah aman</span></div>
+   <div class="fg"><b>12</b><span>driving forces</span></div>
+   <div class="fg"><b id="kcount">5</b><span>critical uncertainties</span></div>
+   <div class="fg"><b>4</b><span>scenarios for 2030</span></div>
+   <div class="fg"><b>8</b><span>signposts</span></div>
+   <div class="fg"><b id="nrcount">3</b><span>no-regret moves</span></div>
   </div>
   <div class="hero">
    <div class="mapbox">
-    <div class="axisy"><span>↑ Industri memakai AI secara mendalam</span></div>
-    <div class="map" id="map" role="img" aria-label="Peta skenario dengan posisi saat ini">
-     <div class="q ah"><div><h3>Arena Hyperscaler</h3><small>Aturan terbuka, AI dipakai mendalam</small></div><div class="w" id="w-ah">25%</div></div>
-     <div class="q nb"><div><h3>Nusantara Berdaulat</h3><small>Aturan berdaulat, AI dipakai mendalam</small></div><div class="w" id="w-nb">25%</div></div>
-     <div class="q pd"><div class="w" id="w-pd">25%</div><div><h3>Penonton Digital</h3><small>Aturan terbuka, AI dipakai dangkal</small></div></div>
-     <div class="q bs"><div class="w" id="w-bs">25%</div><div><h3>Benteng Sepi</h3><small>Aturan berdaulat, AI dipakai dangkal</small></div></div>
+    <div class="axisy"><span>↑ Industry uses AI deeply</span></div>
+    <div class="map" id="map" role="img" aria-label="Scenario map with the current position">
+     <div class="q ah"><div><h3>Arena Hyperscaler</h3><small>Open rules, deep AI use</small></div><div class="w" id="w-ah">25%</div></div>
+     <div class="q nb"><div><h3>Nusantara Berdaulat</h3><small>Sovereign rules, deep AI use</small></div><div class="w" id="w-nb">25%</div></div>
+     <div class="q pd"><div class="w" id="w-pd">25%</div><div><h3>Penonton Digital</h3><small>Open rules, shallow AI use</small></div></div>
+     <div class="q bs"><div class="w" id="w-bs">25%</div><div><h3>Benteng Sepi</h3><small>Sovereign rules, shallow AI use</small></div></div>
      <div class="mark" id="mark" style="left:50%;top:50%"></div>
     </div>
-    <div class="axisx"><span>← Aturan terbuka</span><span>Aturan berdaulat (tertutup) →</span></div>
-    <p class="axisy" style="margin-top:4px"><span>↓ Pemakaian AI masih dangkal</span></p>
+    <div class="axisx"><span>← Open rules</span><span>Sovereign (closed) rules →</span></div>
+    <p class="axisy" style="margin-top:4px"><span>↓ AI use stays shallow</span></p>
     <div class="read" id="read"></div>
    </div>
    <div>
-    <h2>Sinyal penanda</h2>
-    <p class="sub" style="margin-bottom:10px">Pilihan yang aktif = kondisi nyata per 1 Desember 2026. Klik pilihan lain untuk mencoba "bagaimana jika".</p>
+    <h2>Signposts</h2>
+    <p class="sub" style="margin-bottom:10px">The active choice = the real situation as of 1 December 2026. Click another option to try a "what if".</p>
     <div id="sps"></div>
     <div class="tools">
-     <button class="btn dark" id="copy" type="button">Salin ringkasan</button>
-     <button class="btn" id="reset" type="button">Kembalikan ke Desember 2026</button>
+     <button class="btn dark" id="copy" type="button">Copy summary</button>
+     <button class="btn" id="reset" type="button">Reset to December 2026</button>
     </div>
    </div>
   </div>
  </div>
 </section>
 
-<section class="band sec" id="ketahanan">
+<section class="band sec" id="strategies">
  <div class="wrap">
-  <h2>Tiga strategi aman di semua skenario; AI berdaulat skala penuh adalah taruhan besar</h2>
-  <p class="sub">Uji ketahanan: setiap strategi dinilai di keempat skenario. Nilai 1 = rugi, 3 = cukup, 5 = sangat unggul. Skor berbobot memakai bobot skenario dari sinyal penanda. Ubah nilai untuk melihat apakah kesimpulan berubah.</p>
+  <h2>Three strategies are safe in every scenario; full-scale sovereign AI is a big bet</h2>
+  <p class="sub">Wind tunnelling: each strategy is scored in all four scenarios. 1 = loses money, 3 = adequate, 5 = major advantage. The weighted score uses the scenario weights from the signposts. Change a score to see whether the conclusion holds.</p>
   <div class="scroll"><table class="stack" id="rob"></table></div>
-  <p class="ev" style="margin-top:10px">Cara membaca (mengacu Courtney dkk., 1997): <b>langkah aman</b> bila nilai terendahnya ≥ 3; <b>taruhan besar</b> bila nilai terendahnya 1; <b>cadangan</b> bila strategi ini justru unggul saat strategi lain lemah; selebihnya <b>investasi bertahap</b>.</p>
+  <p class="ev" style="margin-top:10px">How to read it (after Courtney et al., 1997): a <b>no-regret move</b> has a lowest score ≥ 3; a <b>big bet</b> has a lowest score of 1; a <b>hedge</b> does well exactly when the other strategies are weak; everything else is a <b>staged investment</b> (real option).</p>
  </div>
 </section>
 
 <section class="band sec" id="drivers">
  <div class="wrap">
-  <h2 id="drvtitle">Lima faktor penentu membentuk sumbu skenario</h2>
-  <p class="sub">Hasil pemindaian lingkungan (Sosial, Teknologi, Ekonomi, Lingkungan, Politik) periode Oktober 2025–November 2026. D = seberapa besar dampaknya, K = seberapa tidak pasti arahnya (nilai 1–5). Faktor penentu bila D ≥ 4 dan K ≥ 4; faktor yang sudah pasti bila D ≥ 4 dan K ≤ 2.</p>
+  <h2 id="drvtitle">Five critical uncertainties form the scenario axes</h2>
+  <p class="sub">Results of the STEEP scan (Social, Technological, Economic, Environmental, Political), October 2025–November 2026. I = how big the impact is, U = how uncertain the direction is (scored 1–5). Critical uncertainty if I ≥ 4 and U ≥ 4; predetermined element if I ≥ 4 and U ≤ 2.</p>
   <div class="two">
    <div class="scroll"><table class="stack" id="drv"></table></div>
-   <div><div class="fig" id="sc"><svg id="scsvg" aria-label="Matriks dampak dan ketidakpastian" role="img"></svg></div>
-    <p class="ev"><span class="dot" style="background:var(--red)"></span>Penentu <span class="dot" style="background:var(--amber);margin-left:12px"></span>Sudah pasti <span class="dot" style="background:var(--mute);margin-left:12px"></span>Pendukung</p></div>
+   <div><div class="fig" id="sc"><svg id="scsvg" aria-label="Impact and uncertainty matrix" role="img"></svg></div>
+    <p class="ev"><span class="dot" style="background:var(--red)"></span>Critical <span class="dot" style="background:var(--amber);margin-left:12px"></span>Predetermined <span class="dot" style="background:var(--mute);margin-left:12px"></span>Secondary</p></div>
   </div>
  </div>
 </section>
 
-<section class="band sec" id="skenario">
+<section class="band sec" id="scenarios">
  <div class="wrap">
-  <h2>Empat gambaran masa depan 2030</h2>
-  <p class="sub">Sumbu mendatar: seberapa terbuka aturan teknologi dan data (P1, P2, P3). Sumbu tegak: seberapa dalam industri memakai AI (E2, E3). Keempatnya sama-sama mungkin terjadi; bobot di bawah mengikuti sinyal penanda saat ini.</p>
+  <h2>Four pictures of 2030</h2>
+  <p class="sub">Horizontal axis: how open the rules on technology and data are (P1, P2, P3). Vertical axis: how deeply industry uses AI (E2, E3). All four are equally plausible; the weights below follow the current signposts.</p>
   <div class="cards" id="cards"></div>
  </div>
 </section>
 
 <section class="band sec">
  <div class="wrap">
-  <h2>Cara kerja: delapan langkah perencanaan skenario</h2>
+  <h2>How it works: eight steps of scenario planning</h2>
   <ol class="steps">
-   <li><b>Tentukan pertanyaan:</b> keputusan investasi layanan AI untuk pelanggan bisnis Telkom, sampai 2030.</li>
-   <li><b>Pindai lingkungan:</b> regulasi, laporan keuangan Telkom, riset industri, standar 6G, berita bisnis.</li>
-   <li><b>Daftar faktor pendorong:</b> 12 faktor, masing-masing dengan bukti terbaru.</li>
-   <li><b>Beri nilai dampak dan ketidakpastian:</b> skala 1–5, dinilai sendiri-sendiri lalu disepakati bersama.</li>
-   <li><b>Pilih dua sumbu:</b> dari faktor penentu yang paling tidak pasti.</li>
-   <li><b>Tulis cerita skenario:</b> empat gambaran 2030 dan artinya bagi Telkom.</li>
-   <li><b>Uji ketahanan strategi:</b> enam strategi diuji di setiap skenario.</li>
-   <li><b>Tetapkan sinyal penanda:</b> delapan indikator dan batas yang memicu keputusan.</li>
+   <li><b>Set the focal question:</b> Telkom's investment decision on AI services for business customers, through 2030.</li>
+   <li><b>Scan the environment:</b> regulation, Telkom's financial reports, industry research, 6G standards, business news.</li>
+   <li><b>List the driving forces:</b> 12 forces, each backed by recent evidence.</li>
+   <li><b>Score impact and uncertainty:</b> 1–5 scale, scored individually first, then agreed as a group.</li>
+   <li><b>Choose two axes:</b> from the most critical uncertainties.</li>
+   <li><b>Write the scenarios:</b> four pictures of 2030 and what each means for Telkom.</li>
+   <li><b>Wind-tunnel the strategies:</b> six strategies tested in every scenario.</li>
+   <li><b>Set the signposts:</b> eight indicators and the thresholds that trigger decisions.</li>
   </ol>
-  <p class="ev">Cara menghitung posisi: setiap pilihan sinyal bernilai −1 sampai +1 pada sumbu mendatar (X) dan/atau tegak (Y). Posisi = rata-rata nilai per sumbu (X dari 4 sinyal, Y dari 5). Bobot skenario = ((1 ± x)/2) × ((1 ± y)/2), sehingga totalnya selalu 100%. Bobot ini alat bantu diskusi, bukan peluang pasti.</p>
-  <details open><summary>Istilah penting</summary><ul class="src" id="gloss"></ul></details>
-  <details><summary>Sumber data (diakses 1 Desember 2026)</summary><ul class="src" id="src"></ul></details>
+  <p class="ev">How the position is calculated: each signpost option scores −1 to +1 on the horizontal (X) and/or vertical (Y) axis. Position = the average per axis (X from 4 signposts, Y from 5). Scenario weight = ((1 ± x)/2) × ((1 ± y)/2), so the weights always add up to 100%. The weights support discussion; they are not probabilities.</p>
+  <details open><summary>Key terms</summary><ul class="src" id="gloss"></ul></details>
+  <details><summary>Data sources (accessed 1 December 2026)</summary><ul class="src" id="src"></ul></details>
  </div>
 </section>
 </main>
-<footer class="wrap foot">Tugas Besar Manajemen Teknologi dan Inovasi (S2) · Kelompok 1: Muhammad Azmi Anfasa Rizqi, Teguh Patriananda, Justin Fairman Tan. Analisis dari data publik (tanpa data internal); nilai adalah penilaian kelompok dan dapat diubah. Tidak berafiliasi dengan PT Telkom Indonesia.</footer>
+<footer class="wrap foot">Major assignment, Management of Technology and Innovation (Master's) · Group 1: Muhammad Azmi Anfasa Rizqi, Teguh Patriananda, Justin Fairman Tan. Built from public data only (no internal data); scores are the group's judgement and can be changed. Not affiliated with PT Telkom Indonesia.</footer>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
 {
 const SC=[
- {id:'nb',name:'Nusantara Berdaulat',col:'var(--red)',qx:1,qy:1,short:'aturan berdaulat, AI dipakai mendalam',text:'Perpres AI terbit 2027. Data dan pemrosesan AI untuk sektor keuangan, kesehatan, dan pemerintahan wajib di pusat data dalam negeri. Operator nasional mendapat jalur cepat izin impor cip; Danantara menambah modal; PLN mempercepat pasokan listrik.',role:'Telkom menjadi tulang punggung AI nasional; AdyaCakra dan ModelHub banyak dipakai. Risikonya: kemampuan eksekusi dan ketergantungan pada satu pemasok GPU.'},
- {id:'ah',name:'Arena Hyperscaler',col:'var(--blue)',qx:-1,qy:1,short:'aturan terbuka, AI dipakai mendalam',text:'Aturan AI ringan, data boleh dikirim ke negara mitra, dan pusat data milik pemain global di Batam beroperasi penuh. Harga komputasi turun dan perusahaan memakai AI lewat platform global.',role:'Untung dari jual komputasi menipis; nilai Telkom bergeser ke jaringan cepat, sewa ruang pusat data, komputasi dekat pelanggan, dan jasa integrasi.'},
- {id:'bs',name:'Benteng Sepi',col:'var(--amber)',qx:1,qy:-1,short:'aturan berdaulat, AI dipakai dangkal',text:'Aturan ketat, tetapi izin impor cip lambat dan antrean listrik panjang. Swasta menahan belanja AI; pembeli utamanya proyek pemerintah dan BUMN.',role:'Infrastruktur AI yang terlanjur dibangun besar berisiko menganggur; pendapatan bergantung pada anggaran negara.'},
- {id:'pd',name:'Penonton Digital',col:'var(--green)',qx:-1,qy:-1,short:'aturan terbuka, AI dipakai dangkal',text:'Pasar terbuka, tetapi pemakaian AI hanya sebatas aplikasi global berlangganan. Indonesia menjadi pengguna, bukan pembuat AI; pembangunan pusat data global tertunda.',role:'Telkom kembali menjadi penyedia internet; peluang tersisa ada pada paket AI siap pakai untuk UMKM lewat PaDi dan Indibiz.'}
+ {id:'nb',name:'Nusantara Berdaulat',col:'var(--red)',qx:1,qy:1,short:'"Sovereign Nusantara": sovereign rules, deep AI use',text:'The presidential AI regulation is issued in 2027. Data and AI processing for finance, health and government must stay in domestic data centers. National operators get a fast track for chip import licences; Danantara adds capital; PLN speeds up power supply.',role:'Telkom becomes the backbone of national AI; AdyaCakra and ModelHub are widely used. Risks: execution capacity and dependence on a single GPU supplier.'},
+ {id:'ah',name:'Arena Hyperscaler',col:'var(--blue)',qx:-1,qy:1,short:'"Hyperscaler Arena": open rules, deep AI use',text:'Light-touch AI rules, data may flow to partner countries, and data centers built by global players in Batam run at full capacity. Compute prices fall and companies use AI through global platforms.',role:'Margins on selling compute shrink; Telkom\'s value shifts to fast networks, data-center colocation, edge computing and integration services.'},
+ {id:'bs',name:'Benteng Sepi',col:'var(--amber)',qx:1,qy:-1,short:'"Lonely Fortress": sovereign rules, shallow AI use',text:'Strict rules, but chip licences are slow and the queue for power is long. Private firms hold back AI spending; the main buyers are government and state-owned enterprises.',role:'AI infrastructure built at full scale risks sitting idle; revenue depends on the state budget.'},
+ {id:'pd',name:'Penonton Digital',col:'var(--green)',qx:-1,qy:-1,short:'"Digital Spectators": open rules, shallow AI use',text:'An open market, but AI use stops at global subscription apps. Indonesia becomes a user of AI, not a maker; global data-center projects are delayed.',role:'Telkom falls back to being an internet provider; the remaining opportunity is ready-made AI packages for small businesses (UMKM) through PaDi and Indibiz.'}
 ];
 const SP=[
- {id:'s1',name:'Perpres Peta Jalan & Etika AI',ax:'Sumbu X',now:'Per Nov 2026: belum diteken',o:[['Belum diteken',0,0],['Diteken + wajib pakai pusat data dalam negeri',1,0],['Diteken dengan aturan ringan',-1,0]]},
- {id:'s2',name:'Izin ekspor cip AI dari Amerika Serikat',ax:'Sumbu X',now:'Sejak Nov 2026: cip AI canggih ke Indonesia wajib izin',o:[['Wajib izin, prosesnya belum jelas',.5,0],['Izin cepat untuk operator tepercaya',-1,0],['Izin > 6 bulan atau ditolak',1,0]]},
- {id:'s3',name:'Lembaga Pelindungan Data Pribadi (PDP)',ax:'Sumbu X',now:'PP 33/2026 sudah terbit; lembaganya belum dibentuk',o:[['Lembaga belum terbentuk',0,0],['Data boleh dikirim ke negara mitra',-1,0],['Pengiriman data ke luar negeri dibatasi',1,0]]},
- {id:'s4',name:'Kapasitas IT pusat data nasional',ax:'Sumbu Y',now:'~580 MW (2026); proyeksi PLN ~3,5 GW (2030)',o:[['Sesuai tren',0,0],['> 1,5 GW pada 2028',0,1],['< 1 GW pada 2028',0,-1]]},
- {id:'s5',name:'Waktu tunggu sambungan listrik PLN',ax:'Sumbu Y',now:'Cadangan daya Batam ~120 MW',o:[['Cadangan terbatas di beberapa wilayah',0,-.5],['Tunggu < 12 bulan',0,1],['Tunggu > 18 bulan',0,-1]]},
- {id:'s6',name:'Bisnis yang memakai AI tingkat lanjut',ax:'Sumbu Y',now:'28% bisnis sudah memakai AI, sebagian besar untuk hal dasar',o:[['Sebagian besar masih dasar',0,-.5],['> 15% bisnis memakai AI lanjut',0,1],['Pemakaian AI berhenti tumbuh',0,-1]]},
- {id:'s7',name:'Pertumbuhan pusat data dan AI Telkom',ax:'Sumbu Y',now:'Pendapatan NeutraDC +17% per tahun, terisi 88% (Jan–Sep 2026)',o:[['Tumbuh sedang (+17%/tahun)',0,.5],['> 25%/tahun selama dua tahun',0,1],['< 10%/tahun',0,-1]]},
- {id:'s8',name:'Pusat data pemain global di Indonesia',ax:'X dan Y',now:'~2.170 MW baru diumumkan (DayOne, Firmus, CoreWeave, Zankore)',o:[['Diumumkan, belum beroperasi',-.5,.5],['≥ 50% beroperasi pada 2028',-1,1],['Mayoritas ditunda',0,-1]]}
+ {id:'s1',name:'Presidential regulation on the AI roadmap & ethics',ax:'X axis',now:'As of Nov 2026: not yet signed',o:[['Not yet signed',0,0],['Signed + domestic data centers required',1,0],['Signed with light-touch rules',-1,0]]},
+ {id:'s2',name:'US export licences for AI chips',ax:'X axis',now:'Since Nov 2026: advanced AI chips to Indonesia need a licence',o:[['Licence required, process unclear',.5,0],['Fast licences for trusted operators',-1,0],['Licence takes > 6 months or is denied',1,0]]},
+ {id:'s3',name:'Personal Data Protection (PDP) agency',ax:'X axis',now:'Government Regulation 33/2026 issued; agency not yet formed',o:[['Agency not yet formed',0,0],['Data may flow to partner countries',-1,0],['Cross-border data transfer restricted',1,0]]},
+ {id:'s4',name:'National data-center IT capacity',ax:'Y axis',now:'~580 MW (2026); PLN projects ~3.5 GW (2030)',o:[['On trend',0,0],['> 1.5 GW by 2028',0,1],['< 1 GW by 2028',0,-1]]},
+ {id:'s5',name:'Waiting time for a PLN power connection',ax:'Y axis',now:'Power reserve in Batam ~120 MW',o:[['Reserves limited in some regions',0,-.5],['Wait < 12 months',0,1],['Wait > 18 months',0,-1]]},
+ {id:'s6',name:'Businesses using advanced AI',ax:'Y axis',now:'28% of businesses use AI, mostly for basic tasks',o:[['Mostly basic use',0,-.5],['> 15% of businesses use advanced AI',0,1],['AI adoption stalls',0,-1]]},
+ {id:'s7',name:'Growth of Telkom\'s data-center and AI business',ax:'Y axis',now:'NeutraDC revenue +17% year on year, 88% occupied (Jan–Sep 2026)',o:[['Moderate growth (+17%/year)',0,.5],['> 25%/year for two years',0,1],['< 10%/year',0,-1]]},
+ {id:'s8',name:'Global players\' data centers in Indonesia',ax:'X and Y',now:'~2,170 MW announced (DayOne, Firmus, CoreWeave, Zankore)',o:[['Announced, not yet operating',-.5,.5],['≥ 50% operating by 2028',-1,1],['Mostly postponed',0,-1]]}
 ];
 const DF=[
- ['P1','Politik','Arah aturan AI nasional','Perpres AI belum diteken per Nov 2026',5,5],
- ['P2','Politik','Persaingan geopolitik cip AI','AS wajibkan izin ekspor cip ke Indonesia',5,5],
- ['E2','Ekonomi','Cukup tidaknya listrik untuk pusat data','~580 MW (2026) menuju ~3,5 GW (2030)',5,4],
- ['P3','Politik','Aturan data pribadi dan pengiriman data ke luar negeri','PP 33/2026 terbit, lembaga PDP belum ada',4,4],
- ['E3','Ekonomi','Untung-rugi AI bagi perusahaan dan UMKM','59% adopter lapor pendapatan naik ~16%',4,4],
- ['E1','Ekonomi','Masuknya pemain pusat data global','~2.170 MW diumumkan 4 pemain',5,3],
- ['T1','Teknologi','Model AI makin murah dan terbuka','Sahabat-AI berbasis Nemotron',4,3],
- ['T2','Teknologi','AI agen (AI yang menjalankan tugas) di perusahaan','Transisi eksperimen ke adopsi tepercaya',4,3],
- ['En1','Lingkungan','Kebutuhan energi hijau dan air pusat data AI','Daya DC AI 8–9× DC biasa',3,3],
- ['S1','Sosial','Pemakaian AI meluas tetapi dangkal','28% bisnis adopsi, mayoritas dasar',4,2],
- ['S2','Sosial','Kesenjangan talenta digital','Gap ~6 juta talenta pada 2030',4,2],
- ['T3','Teknologi','6G dan jaringan siap AI','Standar 6G selesai 2028; komersial ~2030',3,2]
+ ['P1','Political','Direction of national AI rules','AI regulation still unsigned as of Nov 2026',5,5],
+ ['P2','Political','AI chip geopolitics','US requires export licences for chips to Indonesia',5,5],
+ ['E2','Economic','Enough power for data centers','~580 MW (2026) heading to ~3.5 GW (2030)',5,4],
+ ['P3','Political','Personal data rules and cross-border data flows','Regulation 33/2026 issued, PDP agency not yet formed',4,4],
+ ['E3','Economic','Return on AI for companies and small businesses','59% of adopters report revenue up ~16%',4,4],
+ ['E1','Economic','Entry of global data-center players','~2,170 MW announced by 4 players',5,3],
+ ['T1','Technological','AI models getting cheaper and more open','Sahabat-AI built on Nemotron',4,3],
+ ['T2','Technological','AI agents (AI that carries out tasks) at work','Shift from experiments to trusted adoption',4,3],
+ ['En1','Environmental','Green energy and water needs of AI data centers','AI data centers draw 8–9× the power of regular ones',3,3],
+ ['S1','Social','AI use is wide but shallow','28% of businesses adopt AI, mostly basic',4,2],
+ ['S2','Social','Digital talent gap','Gap of ~6 million people by 2030',4,2],
+ ['T3','Technological','6G and AI-ready networks','6G standard done 2028; commercial ~2030',3,2]
 ];
 const OP=[
- ['F','Fondasi kepercayaan: tata kelola data, keamanan siber, SDM AI',[5,4,4,3]],
- ['C','Solusi AI khusus per industri bersama mitra',[5,4,3,3]],
- ['D','Jaringan siap AI dan komputasi dekat pelanggan (edge)',[4,4,3,3]],
- ['B','Pusat data AI dan sewa GPU, diperbesar bertahap',[5,4,2,2]],
- ['E','Kemitraan dengan penyedia cloud global',[2,5,2,4]],
- ['A','AI berdaulat skala penuh (cloud dan model sendiri)',[5,2,2,1]]
+ ['F','Trust foundations: data governance, cybersecurity, AI talent',[5,4,4,3]],
+ ['C','Industry-specific AI solutions with partners',[5,4,3,3]],
+ ['D','AI-ready network and edge computing near customers',[4,4,3,3]],
+ ['B','AI data centers and GPU rental, expanded in stages',[5,4,2,2]],
+ ['E','Partnerships with global cloud providers',[2,5,2,4]],
+ ['A','Full-scale sovereign AI (own cloud and models)',[5,2,2,1]]
 ];
 const SRC=[
- ['Kontan (2 Mar 2026): roadmap sovereign AI Telkom hingga 2028','https://investasi.kontan.co.id/news/telkom-tlkm-bidik-sovereign-ai-indonesia-siapkan-model-ai-lokal-hingga-2028'],
- ['Katadata (4 Nov 2026): Sovereign Digital Technology TelkomGroup','https://katadata.co.id/digital/teknologi/6aeacfaf5ee01/telkomgroup-luncurkan-pengembangan-sovereign-digital-technology-di-dtiif-2026'],
- ['Republika (2 Nov 2026): kinerja Telkom kuartal III 2026','https://ekonomi.republika.co.id/berita/tnv958423/telkom-raup-pendapatan-rp-1135-triliun-di-kuartal-iii-2026'],
- ['Kalawaca (22 Nov 2026): Perpres AI belum diteken','https://kalawaca.com/2026/11/22/perpres-ai-belum-diteken-2026-komdigi/'],
- ['The Edge Malaysia (17 Nov 2026): lisensi ekspor cip AS','https://theedgemalaysia.com/node/826051'],
- ['Bisnis.com (29 Sep 2026): kapasitas dan listrik pusat data','https://teknologi.bisnis.com/read/20260929/101/2007914/ri-kekurangan-energi-bersih-untuk-data-center-ai-yang-haus-air-dan-listrik'],
- ['Katadata (31 Agu 2026): proyek pusat data 2.170 MW','https://katadata.co.id/digital/teknologi/6a955d2909221/indonesia-kebanjiran-proyek-ai-data-center-2170-mw-diburu-empat-pemain-global'],
- ['Bisnis.com (8 Sep 2026): PDP belum efektif tanpa lembaga','https://teknologi.bisnis.com/read/20260908/84/2002386/uu-dan-pp-sudah-ada-pengamat-aturan-pdp-belum-efektif-tanpa-lembaga'],
- ['AWS–Strand Partners (2025): adopsi AI Indonesia','https://press.aboutamazon.com/aws/2025/8/new-aws-research-shows-strong-ai-adoption-momentum-in-indonesia-with-startups-outpacing-large-enterprises-in-innovation'],
- ['Katadata (11 Agu 2026): kesenjangan talenta digital','https://katadata.co.id/digital/teknologi/6a7a8143689d0/ri-masih-kekurangan-6-juta-talenta-digital-di-tengah-maraknya-ancaman-siber'],
- ['IEEE ComSoc (16 Jun 2026): jadwal 3GPP Release 21','https://techblog.comsoc.org/2026/06/16/3gpp-approves-timelines-for-release-21-which-will-specify-6g-ran-and-5g-advanced/'],
+ ['Kontan (2 Mar 2026): Telkom\'s sovereign AI roadmap to 2028','https://investasi.kontan.co.id/news/telkom-tlkm-bidik-sovereign-ai-indonesia-siapkan-model-ai-lokal-hingga-2028'],
+ ['Katadata (4 Nov 2026): TelkomGroup Sovereign Digital Technology','https://katadata.co.id/digital/teknologi/6aeacfaf5ee01/telkomgroup-luncurkan-pengembangan-sovereign-digital-technology-di-dtiif-2026'],
+ ['Republika (2 Nov 2026): Telkom Q3 2026 results','https://ekonomi.republika.co.id/berita/tnv958423/telkom-raup-pendapatan-rp-1135-triliun-di-kuartal-iii-2026'],
+ ['Kalawaca (22 Nov 2026): AI regulation still unsigned','https://kalawaca.com/2026/11/22/perpres-ai-belum-diteken-2026-komdigi/'],
+ ['The Edge Malaysia (17 Nov 2026): US chip export licences','https://theedgemalaysia.com/node/826051'],
+ ['Bisnis.com (29 Sep 2026): data-center capacity and power','https://teknologi.bisnis.com/read/20260929/101/2007914/ri-kekurangan-energi-bersih-untuk-data-center-ai-yang-haus-air-dan-listrik'],
+ ['Katadata (31 Aug 2026): 2,170 MW of data-center projects','https://katadata.co.id/digital/teknologi/6a955d2909221/indonesia-kebanjiran-proyek-ai-data-center-2170-mw-diburu-empat-pemain-global'],
+ ['Bisnis.com (8 Sep 2026): PDP law not effective without an agency','https://teknologi.bisnis.com/read/20260908/84/2002386/uu-dan-pp-sudah-ada-pengamat-aturan-pdp-belum-efektif-tanpa-lembaga'],
+ ['AWS–Strand Partners (2025): AI adoption in Indonesia','https://press.aboutamazon.com/aws/2025/8/new-aws-research-shows-strong-ai-adoption-momentum-in-indonesia-with-startups-outpacing-large-enterprises-in-innovation'],
+ ['Katadata (11 Aug 2026): digital talent gap','https://katadata.co.id/digital/teknologi/6a7a8143689d0/ri-masih-kekurangan-6-juta-talenta-digital-di-tengah-maraknya-ancaman-siber'],
+ ['IEEE ComSoc (16 Jun 2026): 3GPP Release 21 timeline','https://techblog.comsoc.org/2026/06/16/3gpp-approves-timelines-for-release-21-which-will-specify-6g-ran-and-5g-advanced/'],
  ['DataCenterNews Asia (19 Mar 2026): Indosat AI Grid','https://datacenternews.asia/story/indosat-nvidia-build-ai-grid-to-power-sahabat-ai'],
- ['Katadata (6 Nov 2026): cadangan daya Batam','https://katadata.co.id/berita/energi/6aed9688e0fc1/gerak-gesit-pln-menjaga-momentum-data-center'],
- ['IndoTelko (2026): NeutraDC 48,4 MW, aspirasi 1 GW','https://www.indotelko.com/amp/read/1793314134/Telkom-Genjot-Broadband-Kawasan-Industri']
+ ['Katadata (6 Nov 2026): Batam power reserve','https://katadata.co.id/berita/energi/6aed9688e0fc1/gerak-gesit-pln-menjaga-momentum-data-center'],
+ ['IndoTelko (2026): NeutraDC 48.4 MW, 1 GW ambition','https://www.indotelko.com/amp/read/1793314134/Telkom-Genjot-Broadband-Kawasan-Industri']
 ];
-const KEY='navigator-k1-v2';
+const KEY='navigator-k1-en-v1';
 const def=()=>({sp:SP.map(()=>0),df:DF.map(d=>[d[4],d[5]]),op:OP.map(o=>o[2].slice())});
 let st=def();
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.sp&&s.sp.length===SP.length&&s.df&&s.op)st=s}catch(e){}
@@ -286,7 +286,7 @@ const pos=()=>{let x=0,y=0;SP.forEach((s,i)=>{const o=s.o[st.sp[i]];x+=o[1];y+=o
 const weights=()=>{const p=pos();const w={};SC.forEach(s=>{w[s.id]=((1+s.qx*p.x)/2)*((1+s.qy*p.y)/2)});return w};
 const cls=(sc)=>{const mn=Math.min(...sc);return mn>=3?'nr':mn===1?'bb':null};
 const classify=()=>st.op.map((sc,i)=>{const c=cls(sc);if(c)return c;const oth=[0,1,2,3].map(j=>{let t=0,n=0;st.op.forEach((o,k)=>{if(k!==i){t+=o[j];n++}});return t/n});const ma=sc.reduce((a,b)=>a+b,0)/4,mo=oth.reduce((a,b)=>a+b,0)/4;let cv=0;for(let j=0;j<4;j++)cv+=(sc[j]-ma)*(oth[j]-mo);return cv<0?'hd':'or'});
-const CL={nr:['Langkah aman','t-nr'],or:['Investasi bertahap','t-or'],hd:['Cadangan','t-hd'],bb:['Taruhan besar','t-bb']};
+const CL={nr:['No-regret','t-nr'],or:['Staged','t-or'],hd:['Hedge','t-hd'],bb:['Big bet','t-bb']};
 function renderSP(){
  $('sps').innerHTML=SP.map((s,i)=>`<div class="sp"><div class="sphead"><h3>${i+1}. ${s.name}</h3><span class="ax">${s.ax}</span></div><p class="now">${s.now}</p><div class="chips" role="group" aria-label="${s.name}">${s.o.map((o,j)=>`<button type="button" class="chip" data-i="${i}" data-j="${j}" aria-pressed="${st.sp[i]===j}">${o[0]}</button>`).join('')}</div></div>`).join('');
 }
@@ -296,26 +296,26 @@ function renderMap(){
  SC.forEach(s=>$('w-'+s.id).textContent=pct(w[s.id]));
  const vals=SC.map(s=>w[s.id]),mx=Math.max(...vals),mn=Math.min(...vals);
  const lead=SC.filter(s=>w[s.id]>mx-0.01);
- const xy=`Posisi x = ${p.x.toFixed(2)}, y = ${p.y.toFixed(2)}.`;
- $('read').innerHTML=mx-mn<0.05?`<b>Sinyal masih seimbang.</b> Belum ada skenario yang lebih kuat, jadi jalankan dulu langkah-langkah yang aman. ${xy}`:`<b>Sinyal condong ke ${lead.map(s=>s.name).join(' dan ')}</b> (${lead.length>1?'masing-masing ':''}${pct(mx)}). ${xy}`;
+ const xy=`Position x = ${p.x.toFixed(2)}, y = ${p.y.toFixed(2)}.`;
+ $('read').innerHTML=mx-mn<0.05?`<b>Signals are still balanced.</b> No scenario is ahead yet, so start with the no-regret moves. ${xy}`:`<b>Signals lean toward ${lead.map(s=>s.name).join(' and ')}</b> (${lead.length>1?'each ':''}${pct(mx)}). ${xy}`;
 }
 function renderRob(){
  const w=weights(),c=classify();
  const rows=st.op.map((sc,i)=>{const avg=sc.reduce((a,b)=>a+b,0)/4,mn=Math.min(...sc),ws=SC.reduce((t,s,j)=>t+w[s.id]*sc[j],0);return {i,sc,avg,mn,ws,c:c[i]}});
- const head=`<thead><tr><th>Strategi</th>${SC.map(s=>`<th class="n"><span class="dot" style="background:${s.col}"></span>${s.name}</th>`).join('')}<th class="n">Rata-rata</th><th class="n">Min</th><th class="n">Skor berbobot</th><th class="barcell"></th><th>Jenis</th></tr></thead>`;
- const body=rows.map(r=>`<tr><td data-l="Opsi"><b>${OP[r.i][0]}.</b> ${OP[r.i][1]}</td>${r.sc.map((v,j)=>`<td class="n" data-l="${SC[j].name}"><select aria-label="${OP[r.i][0]} di ${SC[j].name}" data-o="${r.i}" data-s="${j}">${[1,2,3,4,5].map(k=>`<option${k===v?' selected':''}>${k}</option>`).join('')}</select></td>`).join('')}<td class="n" data-l="Rata-rata">${r.avg.toFixed(2).replace('.',',')}</td><td class="n" data-l="Min">${r.mn}</td><td class="n" data-l="Skor berbobot"><b>${r.ws.toFixed(2).replace('.',',')}</b></td><td class="barcell" data-l=""><span class="bar" style="width:${(r.ws/5*100).toFixed(1)}%"></span></td><td data-l="Jenis"><span class="tag ${CL[r.c][1]}">${CL[r.c][0]}</span></td></tr>`).join('');
+ const head=`<thead><tr><th>Strategy</th>${SC.map(s=>`<th class="n"><span class="dot" style="background:${s.col}"></span>${s.name}</th>`).join('')}<th class="n">Average</th><th class="n">Min</th><th class="n">Weighted</th><th class="barcell"></th><th>Type</th></tr></thead>`;
+ const body=rows.map(r=>`<tr><td data-l="Strategy"><b>${OP[r.i][0]}.</b> ${OP[r.i][1]}</td>${r.sc.map((v,j)=>`<td class="n" data-l="${SC[j].name}"><select aria-label="${OP[r.i][0]} in ${SC[j].name}" data-o="${r.i}" data-s="${j}">${[1,2,3,4,5].map(k=>`<option${k===v?' selected':''}>${k}</option>`).join('')}</select></td>`).join('')}<td class="n" data-l="Average">${r.avg.toFixed(2)}</td><td class="n" data-l="Min">${r.mn}</td><td class="n" data-l="Weighted"><b>${r.ws.toFixed(2)}</b></td><td class="barcell" data-l=""><span class="bar" style="width:${(r.ws/5*100).toFixed(1)}%"></span></td><td data-l="Type"><span class="tag ${CL[r.c][1]}">${CL[r.c][0]}</span></td></tr>`).join('');
  $('rob').innerHTML=head+'<tbody>'+body+'</tbody>';
  $('nrcount').textContent=c.filter(x=>x==='nr').length;
 }
 const dcls=(d,k)=>d>=4&&k>=4?'k':d>=4&&k<=2?'p':'s';
-const DCL={k:['Penentu','t-k'],p:['Sudah pasti','t-p'],s:['Pendukung','t-s']};
+const DCL={k:['Critical','t-k'],p:['Predetermined','t-p'],s:['Secondary','t-s']};
 function renderDrv(){
  const rows=DF.map((d,i)=>({d,i,D:st.df[i][0],K:st.df[i][1]})).sort((a,b)=>b.D*b.K-a.D*a.K||b.D-a.D);
- const sel=(i,f,v)=>`<select aria-label="${DF[i][0]} ${f===0?'dampak':'ketidakpastian'}" data-d="${i}" data-f="${f}">${[1,2,3,4,5].map(k=>`<option${k===v?' selected':''}>${k}</option>`).join('')}</select>`;
- $('drv').innerHTML=`<thead><tr><th>Kode</th><th>Faktor pendorong</th><th class="n">D</th><th class="n">K</th><th class="n">D×K</th><th>Kelas</th></tr></thead><tbody>${rows.map(r=>{const c=dcls(r.D,r.K);return `<tr><td data-l="Kode"><b>${r.d[0]}</b></td><td data-l="Faktor">${r.d[2]}<div class="ev">${r.d[1]} · ${r.d[3]}</div></td><td class="n" data-l="Dampak">${sel(r.i,0,r.D)}</td><td class="n" data-l="Ketidakpastian">${sel(r.i,1,r.K)}</td><td class="n" data-l="D×K"><b>${r.D*r.K}</b></td><td data-l="Kelas"><span class="tag ${DCL[c][1]}">${DCL[c][0]}</span></td></tr>`}).join('')}</tbody>`;
+ const sel=(i,f,v)=>`<select aria-label="${DF[i][0]} ${f===0?'impact':'uncertainty'}" data-d="${i}" data-f="${f}">${[1,2,3,4,5].map(k=>`<option${k===v?' selected':''}>${k}</option>`).join('')}</select>`;
+ $('drv').innerHTML=`<thead><tr><th>Code</th><th>Driving force</th><th class="n">I</th><th class="n">U</th><th class="n">I×U</th><th>Class</th></tr></thead><tbody>${rows.map(r=>{const c=dcls(r.D,r.K);return `<tr><td data-l="Code"><b>${r.d[0]}</b></td><td data-l="Driving force">${r.d[2]}<div class="ev">${r.d[1]} · ${r.d[3]}</div></td><td class="n" data-l="Impact">${sel(r.i,0,r.D)}</td><td class="n" data-l="Uncertainty">${sel(r.i,1,r.K)}</td><td class="n" data-l="I×U"><b>${r.D*r.K}</b></td><td data-l="Class"><span class="tag ${DCL[c][1]}">${DCL[c][0]}</span></td></tr>`}).join('')}</tbody>`;
  const kc=st.df.filter(v=>dcls(v[0],v[1])==='k').length;
  $('kcount').textContent=kc;
- $('drvtitle').textContent=(kc===5?'Lima':kc)+' faktor penentu membentuk sumbu skenario';
+ $('drvtitle').textContent=(kc===5?'Five':kc)+' critical uncertainties form the scenario axes';
  drawSc();
 }
 function drawSc(){
@@ -326,7 +326,7 @@ function drawSc(){
  g+=`<rect x="${X(3.5)}" y="${Y(5.5)}" width="${X(5.5)-X(3.5)}" height="${Y(3.5)-Y(5.5)}" fill="var(--red)" opacity=".08"/>`;
  g+=`<rect x="${X(.5)}" y="${Y(5.5)}" width="${X(2.5)-X(.5)}" height="${Y(3.5)-Y(5.5)}" fill="var(--amber)" opacity=".12"/>`;
  for(let v=1;v<=5;v++){g+=`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--rule)"/><line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${X(v)}" y="${H-m.b+18}" text-anchor="middle" font-size="13" fill="var(--mute)">${v}</text><text x="${m.l-10}" y="${Y(v)+4}" text-anchor="end" font-size="13" fill="var(--mute)">${v}</text>`}
- g+=`<text x="${(m.l+W-m.r)/2}" y="${H-4}" text-anchor="middle" font-size="13" fill="var(--ink)">Ketidakpastian →</text><text transform="translate(12 ${(m.t+H-m.b)/2}) rotate(-90)" text-anchor="middle" font-size="13" fill="var(--ink)">Dampak →</text>`;
+ g+=`<text x="${(m.l+W-m.r)/2}" y="${H-4}" text-anchor="middle" font-size="13" fill="var(--ink)">Uncertainty →</text><text transform="translate(12 ${(m.t+H-m.b)/2}) rotate(-90)" text-anchor="middle" font-size="13" fill="var(--ink)">Impact →</text>`;
  const grp={};st.df.forEach((v,i)=>{const k=v[0]+'-'+v[1];(grp[k]=grp[k]||[]).push(i)});
  const col={k:'var(--red)',p:'var(--amber)',s:'var(--mute)'};
  Object.values(grp).forEach(ids=>{ids.forEach((i,n)=>{const v=st.df[i],c=dcls(v[0],v[1]);const dy=(n-(ids.length-1)/2)*18;const x=X(v[1]),y=Y(v[0])+dy;const lab=W<420?DF[i][0]:DF[i][0];g+=`<circle cx="${x}" cy="${y}" r="7" fill="${col[c]}"/><text x="${x+11}" y="${y+4}" font-size="13" font-weight="600" fill="var(--ink)">${lab}</text>`})});
@@ -334,16 +334,16 @@ function drawSc(){
 }
 function renderCards(){
  const w=weights();
- $('cards').innerHTML=SC.map(s=>`<article class="card" style="border-color:${s.col}"><h3>${s.name} <span class="ev">· ${s.short}</span></h3><p class="pw">Bobot saat ini ${pct(w[s.id])}</p><p>${s.text}</p><p><b>Implikasi bagi Telkom:</b> ${s.role}</p></article>`).join('');
+ $('cards').innerHTML=SC.map(s=>`<article class="card" style="border-color:${s.col}"><h3>${s.name} <span class="ev">· ${s.short}</span></h3><p class="pw">Current weight ${pct(w[s.id])}</p><p>${s.text}</p><p><b>What it means for Telkom:</b> ${s.role}</p></article>`).join('');
 }
-const GL=[['Technology foresight','kajian sistematis tentang arah perubahan teknologi di masa depan'],['Scenario planning','menyusun beberapa gambaran masa depan yang mungkin, bukan satu ramalan'],['Faktor pendorong (driving forces)','hal di luar perusahaan yang menggerakkan perubahan'],['Faktor penentu (ketidakpastian kritis)','faktor berdampak besar yang arahnya belum jelas'],['Sinyal penanda (signposts)','indikator yang dipantau untuk tahu skenario mana yang sedang terjadi'],['Uji ketahanan (wind tunnelling)','menguji tiap strategi di setiap skenario'],['Langkah aman (no-regret)','strategi yang tetap menguntungkan di semua skenario'],['Investasi bertahap (opsi riil)','investasi kecil dulu, diperbesar bila sinyal mendukung'],['Cadangan (hedge)','strategi yang unggul saat strategi utama lemah'],['Taruhan besar (big bet)','komitmen besar yang hanya menang di satu skenario'],['AI berdaulat (sovereign AI)','AI yang data, model, dan infrastrukturnya dikuasai di dalam negeri'],['Hyperscaler','penyedia cloud raksasa global seperti AWS, Google, dan Microsoft']];
+const GL=[['Technology foresight','a systematic look at where technology is heading in the long term'],['Scenario planning','building several plausible pictures of the future instead of one forecast'],['Driving forces','outside forces that push change, such as rules or prices'],['Critical uncertainties','high-impact forces whose direction is still unclear; they become the scenario axes'],['Predetermined elements','high-impact forces whose direction is already clear'],['Signposts','indicators watched to tell which scenario is unfolding'],['Wind tunnelling','testing each strategy in every scenario'],['No-regret move','a strategy that pays off in every scenario'],['Staged investment (real option)','start small, scale up when the signals support it'],['Hedge','a strategy that does well when the main bet does badly'],['Big bet','a large commitment that only wins in one scenario'],['Sovereign AI','AI whose data, models and infrastructure are controlled within the country'],['Hyperscaler','a global cloud giant such as AWS, Google or Microsoft']];
 function renderSrc(){$('gloss').innerHTML=GL.map(g=>`<li><b>${g[0]}</b>: ${g[1]}</li>`).join('');$('src').innerHTML=SRC.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a></li>`).join('')}
 function all(){renderSP();renderMap();renderRob();renderDrv();renderCards()}
 document.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.sp[+b.dataset.i]=+b.dataset.j;save();document.querySelectorAll(`.chip[data-i="${b.dataset.i}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));renderMap();renderRob();renderCards()});
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.o!==undefined){st.op[+t.dataset.o][+t.dataset.s]=+t.value;save();renderRob()}else if(t.dataset.d!==undefined){st.df[+t.dataset.d][+t.dataset.f]=+t.value;save();renderDrv()}});
-$('reset').addEventListener('click',()=>{st=def();save();all();toast('Dikembalikan ke kondisi Desember 2026')});
+$('reset').addEventListener('click',()=>{st=def();save();all();toast('Reset to December 2026')});
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),1800)}
-$('copy').addEventListener('click',()=>{const p=pos(),w=weights(),c=classify();const txt=['Telkom AI 2030 Scenario Navigator (Kelompok 1)',`Posisi: x=${p.x.toFixed(2)}, y=${p.y.toFixed(2)}`,'Bobot skenario: '+SC.map(s=>`${s.name} ${pct(w[s.id])}`).join('; '),'Sinyal: '+SP.map((s,i)=>`${i+1}) ${s.o[st.sp[i]][0]}`).join('; '),'Strategi: '+OP.map((o,i)=>`${o[0]} ${CL[c[i]][0]}`).join('; ')].join('\n');navigator.clipboard.writeText(txt).then(()=>toast('Ringkasan disalin'),()=>toast('Salin tidak diizinkan di tampilan ini'))});
+$('copy').addEventListener('click',()=>{const p=pos(),w=weights(),c=classify();const txt=['Telkom AI 2030 Scenario Navigator (Group 1)',`Position: x=${p.x.toFixed(2)}, y=${p.y.toFixed(2)}`,'Scenario weights: '+SC.map(s=>`${s.name} ${pct(w[s.id])}`).join('; '),'Signposts: '+SP.map((s,i)=>`${i+1}) ${s.o[st.sp[i]][0]}`).join('; '),'Strategies: '+OP.map((o,i)=>`${o[0]} ${CL[c[i]][0]}`).join('; ')].join('\n');navigator.clipboard.writeText(txt).then(()=>toast('Summary copied'),()=>toast('Copying is not allowed in this view'))});
 const ro=new ResizeObserver(drawSc);ro.observe($('sc'));
 renderSrc();all();
 }
