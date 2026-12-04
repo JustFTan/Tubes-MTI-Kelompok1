@@ -145,10 +145,10 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
    <div class="mapbox">
     <div class="axisy"><span>↑ Industry uses AI deeply</span></div>
     <div class="map" id="map" role="img" aria-label="Scenario map with the current position">
-     <div class="q ah"><div><h3>Arena Hyperscaler</h3><small>Open rules, deep AI use</small></div><div class="w" id="w-ah">25%</div></div>
-     <div class="q nb"><div><h3>Nusantara Berdaulat</h3><small>Sovereign rules, deep AI use</small></div><div class="w" id="w-nb">25%</div></div>
-     <div class="q pd"><div class="w" id="w-pd">25%</div><div><h3>Penonton Digital</h3><small>Open rules, shallow AI use</small></div></div>
-     <div class="q bs"><div class="w" id="w-bs">25%</div><div><h3>Benteng Sepi</h3><small>Sovereign rules, shallow AI use</small></div></div>
+     <div class="q ah"><div><h3>Hyperscaler Arena</h3><small>Open rules, deep AI use</small></div><div class="w" id="w-ah">25%</div></div>
+     <div class="q nb"><div><h3>Sovereign Nusantara</h3><small>Sovereign rules, deep AI use</small></div><div class="w" id="w-nb">25%</div></div>
+     <div class="q pd"><div class="w" id="w-pd">25%</div><div><h3>Digital Spectators</h3><small>Open rules, shallow AI use</small></div></div>
+     <div class="q bs"><div class="w" id="w-bs">25%</div><div><h3>Lonely Fortress</h3><small>Sovereign rules, shallow AI use</small></div></div>
      <div class="mark" id="mark" style="left:50%;top:50%"></div>
     </div>
     <div class="axisx"><span>← Open rules</span><span>Sovereign (closed) rules →</span></div>
@@ -222,10 +222,10 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 <script>
 {
 const SC=[
- {id:'nb',name:'Nusantara Berdaulat',col:'var(--red)',qx:1,qy:1,short:'"Sovereign Nusantara": sovereign rules, deep AI use',text:'The presidential AI regulation is issued in 2027. Data and AI processing for finance, health and government must stay in domestic data centers. National operators get a fast track for chip import licences; Danantara adds capital; PLN speeds up power supply.',role:'Telkom becomes the backbone of national AI; AdyaCakra and ModelHub are widely used. Risks: execution capacity and dependence on a single GPU supplier.'},
- {id:'ah',name:'Arena Hyperscaler',col:'var(--blue)',qx:-1,qy:1,short:'"Hyperscaler Arena": open rules, deep AI use',text:'Light-touch AI rules, data may flow to partner countries, and data centers built by global players in Batam run at full capacity. Compute prices fall and companies use AI through global platforms.',role:'Margins on selling compute shrink; Telkom\'s value shifts to fast networks, data-center colocation, edge computing and integration services.'},
- {id:'bs',name:'Benteng Sepi',col:'var(--amber)',qx:1,qy:-1,short:'"Lonely Fortress": sovereign rules, shallow AI use',text:'Strict rules, but chip licences are slow and the queue for power is long. Private firms hold back AI spending; the main buyers are government and state-owned enterprises.',role:'AI infrastructure built at full scale risks sitting idle; revenue depends on the state budget.'},
- {id:'pd',name:'Penonton Digital',col:'var(--green)',qx:-1,qy:-1,short:'"Digital Spectators": open rules, shallow AI use',text:'An open market, but AI use stops at global subscription apps. Indonesia becomes a user of AI, not a maker; global data-center projects are delayed.',role:'Telkom falls back to being an internet provider; the remaining opportunity is ready-made AI packages for small businesses (UMKM) through PaDi and Indibiz.'}
+ {id:'nb',name:'Sovereign Nusantara',col:'var(--red)',qx:1,qy:1,short:'sovereign rules, deep AI use',text:'The presidential AI regulation is issued in 2027. Data and AI processing for finance, health and government must stay in domestic data centers. National operators get a fast track for chip import licences; Danantara adds capital; PLN speeds up power supply.',role:'Telkom becomes the backbone of national AI; AdyaCakra and ModelHub are widely used. Risks: execution capacity and dependence on a single GPU supplier.'},
+ {id:'ah',name:'Hyperscaler Arena',col:'var(--blue)',qx:-1,qy:1,short:'open rules, deep AI use',text:'Light-touch AI rules, data may flow to partner countries, and data centers built by global players in Batam run at full capacity. Compute prices fall and companies use AI through global platforms.',role:'Margins on selling compute shrink; Telkom\'s value shifts to fast networks, data-center colocation, edge computing and integration services.'},
+ {id:'bs',name:'Lonely Fortress',col:'var(--amber)',qx:1,qy:-1,short:'sovereign rules, shallow AI use',text:'Strict rules, but chip licences are slow and the queue for power is long. Private firms hold back AI spending; the main buyers are government and state-owned enterprises.',role:'AI infrastructure built at full scale risks sitting idle; revenue depends on the state budget.'},
+ {id:'pd',name:'Digital Spectators',col:'var(--green)',qx:-1,qy:-1,short:'open rules, shallow AI use',text:'An open market, but AI use stops at global subscription apps. Indonesia becomes a user of AI, not a maker; global data-center projects are delayed.',role:'Telkom falls back to being an internet provider; the remaining opportunity is ready-made AI packages for small businesses (UMKM) through PaDi and Indibiz.'}
 ];
 const SP=[
  {id:'s1',name:'Presidential regulation on the AI roadmap & ethics',ax:'X axis',now:'As of Nov 2026: not yet signed',o:[['Not yet signed',0,0],['Signed + domestic data centers required',1,0],['Signed with light-touch rules',-1,0]]},

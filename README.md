@@ -17,7 +17,7 @@ This is the artifact for the major assignment in **Management of Technology and 
 - **Live scenario map**: set the status of 8 signposts; the "current position" marker on the 2×2 matrix moves and the weight of each scenario is recalculated.
 - **Strategy wind tunnel**: the scores of 6 strategies across 4 scenarios can be edited; the average, lowest score, weighted score and strategy type (no-regret, staged investment, hedge, big bet) update automatically.
 - **Driving forces**: the impact and uncertainty scores of 12 STEEP forces can be edited, and the matrix is redrawn.
-- **Four scenarios for 2030**: Nusantara Berdaulat (Sovereign Nusantara), Arena Hyperscaler (Hyperscaler Arena), Benteng Sepi (Lonely Fortress) and Penonton Digital (Digital Spectators).
+- **Four scenarios for 2030**: Sovereign Nusantara, Hyperscaler Arena, Lonely Fortress and Digital Spectators.
 - Method steps, key terms and data sources.
 
 ## Running it
